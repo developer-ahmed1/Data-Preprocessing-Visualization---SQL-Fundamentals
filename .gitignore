@@ -1,0 +1,20 @@
+# Relational SQL database files (binary)
+*.db
+
+# Technical Word reports (requested to ignore docx)
+*.docx
+temp_*.docx
+
+# Report Generator script (requested to ignore)
+report_generator.py
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
